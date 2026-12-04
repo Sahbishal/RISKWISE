@@ -56,6 +56,7 @@ Built for the **Snowflake CoCo CLI Hackathon**, RISKWISE natively leverages **Sn
 - **Core Components**: Case ID, Customer ID, Risk score decomposition table, transaction matrix, visual timeline, grounded regulatory citations, and recommended next steps.
 ---
 
+
 ## Hero Showcase Case: Customer C102 (Alexander Vance)
 
 RISKWISE includes a deterministic end-to-end demonstration workflow:
